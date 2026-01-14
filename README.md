@@ -67,9 +67,3 @@ Sistema de gestão de chamados desenvolvido em **Salesforce Lightning**, com foc
    - O Flow envia **email de alerta** para o gerente  
 4. Consultar o **gráfico de barras** para ver a quantidade de chamados por prioridade
 
----
-
-## Resultado
-- Demonstra domínio de **Salesforce Lightning**, **Flow** e **objetos customizados**.  
-- Projeto completo para portfólio de **Analista/Admin Júnior Salesforce**.  
-- Tempo de execução aproximado: **1 hora**
